@@ -1,0 +1,199 @@
+========================================
+KONTEN LANDING PAGE - SMKN 1 BOYOLANGU
+========================================
+
+
+########################################
+# NAVBAR
+########################################
+
+SMKN 1 BOYOLANGU
+Home
+Tentang Kami
+Program Keahlian
+Galeri
+Contact
+
+
+########################################
+# HERO SECTION
+########################################
+
+WELCOME TO
+
+SMK NEGERI 1 BOYOLANGU
+
+Kami menciptakan lingkungan belajar yang interaktif dan inspiratif, sehingga setiap siswa dapat belajar dengan nyaman, aktif, dan percaya diri.
+
+[Button] Jelajahi Sekolah
+[Button] Hubungi Kami
+
+
+########################################
+# SECTION: TENTANG KAMI
+########################################
+
+TENTANG KAMI
+
+Sekolah dengan Komitmen Mencetak Generasi Unggul
+
+SMK Negeri 1 Boyolangu mencetak lulusan yang unggul, berkarakter, dan siap kerja melalui pembelajaran berbasis proyek serta kerja sama dengan dunia industri.
+
+[Button] Lihat Selengkapnya
+
+
+--- Card 1: Visi ---
+Visi
+Unggul, berkarakter, siap kerja, wirausaha, dan studi lanjut.
+
+--- Card 2: Misi ---
+Misi
+Membangun hardskill, softskill, dan karakter siswa melalui pembelajaran berbasis proyek dan Teaching Factory.
+
+--- Card 3: Sejarah (diperbaiki, sebelumnya duplikat teks Misi) ---
+Sejarah
+SMK Negeri 1 Boyolangu berawal dari SMEA Mardi Putero yang didirikan oleh Yayasan Mardi Putero pada tahun 1960/1961.
+
+
+########################################
+# SECTION: KEUNGGULAN KAMI
+########################################
+
+KEUNGGULAN KAMI
+
+Why Choose Our School
+
+
+--- Card 1 ---
+Penguatan Tefa
+KB-pusat pengembangan bahasa asing untuk mendukung kesiapan siswa menghadapi dunia kerja global.
+
+--- Card 2 ---
+Bekerja di Jepang
+Siap studi lanjut dan bekerja di Jepang melalui program kerja sama dan pembekalan bahasa serta budaya kerja.
+
+--- Card 3 ---
+Kampus D3 PENS
+SMK Negeri 1 Boyolangu menjadi kelas D3 PENS, membuka jalur studi lanjut langsung bagi lulusan.
+
+
+########################################
+# SECTION: PROGRAM KEAHLIAN
+########################################
+
+PROGRAM / JURUSAN
+
+Program Keahlian Kami
+
+Temukan jurusan yang sesuai dengan minat dan bakatmu untuk mempersiapkan masa depan.
+
+
+--- Card 1: RPL ---
+RPL
+Rekayasa Perangkat Lunak
+Membekali siswa dengan keterampilan pemrograman dan pengembangan aplikasi web serta mobile.
+
+--- Card 2: AKL ---
+AKL
+Akuntansi
+Melatih siswa dalam pengelolaan keuangan dan penyusunan laporan sesuai standar dunia kerja.
+
+--- Card 3: TKJ ---
+TKJ
+Teknik Komputer dan Jaringan
+Mendidik siswa menguasai instalasi jaringan dan administrasi sistem komputer.
+
+--- Card 4: AN ---
+AN
+Animasi
+Mengasah kreativitas siswa dalam produksi animasi 2D dan 3D serta desain karakter.
+
+[Button] Lihat Selengkapnya
+
+
+########################################
+# SECTION: FASILITAS PENDUKUNG
+########################################
+
+FASILITAS SEKOLAH
+
+FASILITAS PENDUKUNG
+
+Fasilitas yang mendukung proses belajar dan pengembangan potensi siswa.
+
+(subjudul diperbaiki - sebelumnya masih memakai teks dari section Program Keahlian)
+
+
+--- Card 1: Laboratorium ---
+Laboratorium
+Dilengkapi komputer dan software modern untuk praktik dan pembelajaran digital.
+Selengkapnya →
+
+--- Card 2: Perpustakaan ---
+Perpustakaan
+Ruang belajar nyaman dengan koleksi buku dan sumber belajar digital yang lengkap.
+Selengkapnya →
+
+--- Card 3: Ruang Kelas ---
+Ruang Kelas
+Ruang kelas luas dan nyaman untuk suasana belajar yang produktif.
+Selengkapnya →
+
+
+########################################
+# SECTION: GALERI SEKOLAH
+########################################
+
+GALERI SEKOLAH
+
+Momen Berharga di SMKN 1 Boyolangu
+
+Lihatlah keseharian kami, dari aktivitas belajar di kelas, praktikum di laboratorium, hingga prestasi yang kami raih di tingkat nasional.
+
+[Button] Lihat: Seluruh Galeri
+
+
+########################################
+# SECTION: CONTACT US
+########################################
+
+Contact Us
+
+Hubungi kami untuk informasi seputar pendaftaran, program, atau layanan sekolah.
+
+Name
+[Enter your name]
+
+Number
+[Enter your number]
+
+Email
+[Enter your email]
+
+Message
+[Your message]
+
+[Button] Send Message
+
+
+########################################
+# FOOTER
+########################################
+
+SMKN 1 Boyolangu
+Mewujudkan generasi unggul, berkarakter, dan siap menghadapi tantangan masa depan melalui pendidikan berkualitas.
+
+Quick Links
+Home
+About
+Contact Us
+
+Contact Us
+Jl. Mangunsarkoro No. 01, Boyolangu, Tulungagung
+(0355) 123456
+info@smkn1boyolangu.sch.id
+
+Location
+[Map]
+
+© 2026 SMKN 1 Boyolangu. All Rights Reserved.
