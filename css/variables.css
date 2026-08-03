@@ -1,0 +1,214 @@
+/* ==========================================================================
+   SMKN 1 BOYOLANGU - DESIGN SYSTEM VARIABLES & COMMON UTILITIES
+   Colors: Soft Cream (#f8f7f2), Primary Green (#2e7d32), Highlight Green (#38a169)
+   ========================================================================== */
+
+:root {
+  --bg-main: #f8f7f2;
+  --bg-card: #ffffff;
+  --bg-dark-footer: #21301c;
+  --bg-dark-footer-bottom: #182414;
+  
+  --primary-green: #2e7d32;
+  --primary-dark: #1b5e20;
+  --highlight-green: #38a169;
+  --accent-lime: #48bb78;
+  --light-green-bg: rgba(46, 125, 50, 0.08);
+
+  --text-dark: #111111;
+  --text-body: #333333;
+  --text-muted: #666666;
+  --text-light: #888888;
+  --text-white: #ffffff;
+
+  --border-color: #e5e3d8;
+  --border-green: #38a169;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 20px 45px rgba(0, 0, 0, 0.12);
+
+  --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* --------------------------------------------------------------------------
+   2. Reset & Common Styles
+   -------------------------------------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-body);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.25;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 85px 0;
+  position: relative;
+  overflow-x: clip;
+}
+
+.section-header {
+  margin-bottom: 56px;
+}
+
+.section-header.center {
+  text-align: center;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-tag-green {
+  display: inline-block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary-green);
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 38px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+}
+
+.section-subtitle {
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.highlight-green {
+  color: var(--primary-green);
+}
+
+/* --------------------------------------------------------------------------
+   Buttons & CTAs
+   -------------------------------------------------------------------------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 13px 30px;
+  border-radius: var(--radius-full);
+  transition: var(--transition);
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.btn-primary-green {
+  background-color: var(--primary-green);
+  color: var(--text-white);
+  box-shadow: 0 6px 18px rgba(46, 125, 50, 0.25);
+}
+
+.btn-primary-green:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(46, 125, 50, 0.35);
+}
+
+.btn-white-outline {
+  background-color: transparent;
+  color: var(--text-white);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+.btn-white-outline:hover {
+  background-color: var(--text-white);
+  color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-pill-outline {
+  background-color: transparent;
+  color: var(--text-dark);
+  border-color: #68a848;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 50px;
+  border-width: 1.5px;
+}
+
+.btn-pill-outline:hover {
+  background-color: var(--primary-green);
+  color: var(--text-white);
+  border-color: var(--primary-green);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(46, 125, 50, 0.25);
+}
+
+/* --------------------------------------------------------------------------
+   Decorative Background Accents
+   -------------------------------------------------------------------------- */
+.bg-wavy-accent {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle, rgba(46, 125, 50, 0.12) 0%, rgba(46, 125, 50, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.wavy-left {
+  left: -100px;
+  top: 20%;
+}
+
+.wavy-right {
+  right: -100px;
+  top: 40%;
+}
+
+.wavy-right-bottom {
+  right: -80px;
+  bottom: 10%;
+}

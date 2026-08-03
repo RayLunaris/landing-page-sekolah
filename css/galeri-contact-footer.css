@@ -1,0 +1,356 @@
+/* ==========================================================================
+   SMKN 1 BOYOLANGU - GALERI SEKOLAH, CONTACT US, FOOTER & TOAST STYLES
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   9. Section: Galeri Sekolah (Tilted Composition)
+   -------------------------------------------------------------------------- */
+.section-galeri {
+  background-color: var(--bg-main);
+  overflow: hidden;
+  padding: 100px 0;
+}
+
+.galeri-split-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.galeri-composition-wrapper {
+  position: relative;
+  height: 520px;
+  width: 100%;
+  max-width: 580px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.galeri-composition-wrapper::before {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border: 1.5px dashed rgba(76, 175, 80, 0.45);
+  border-radius: 50%;
+  top: 10px;
+  left: 10px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.galeri-composition-wrapper::after {
+  content: "";
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  border: 1.5px dashed rgba(76, 175, 80, 0.45);
+  border-radius: 50%;
+  bottom: 0px;
+  right: 15px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.photo-card {
+  position: absolute;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.14), 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 6px solid #ffffff;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.card-main-tilted {
+  width: 335px;
+  height: 355px;
+  top: 10px;
+  left: 15px;
+  transform: rotate(-7deg);
+  z-index: 1;
+}
+
+.card-sub-tilted {
+  width: 375px;
+  height: 250px;
+  top: 175px;
+  right: 5px;
+  transform: rotate(4deg);
+  z-index: 2;
+}
+
+.card-mini-tilted {
+  width: 285px;
+  height: 200px;
+  bottom: 15px;
+  left: 45px;
+  transform: rotate(-11deg);
+  z-index: 3;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.galeri-composition-wrapper:hover .card-main-tilted {
+  transform: rotate(-5deg) scale(1.02);
+  z-index: 4;
+}
+
+.galeri-composition-wrapper:hover .card-sub-tilted {
+  transform: rotate(2deg) scale(1.02);
+  z-index: 4;
+}
+
+.galeri-composition-wrapper:hover .card-mini-tilted {
+  transform: rotate(-8deg) scale(1.03);
+  z-index: 4;
+}
+
+.photo-card:hover {
+  z-index: 10 !important;
+  transform: scale(1.06) !important;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.22) !important;
+}
+
+.photo-card:hover img {
+  transform: scale(1.08);
+}
+
+.galeri-text-content {
+  max-width: 500px;
+}
+
+.galeri-desc {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+/* --------------------------------------------------------------------------
+   10. Section: Contact Us
+   -------------------------------------------------------------------------- */
+.section-contact {
+  background-color: var(--bg-main);
+}
+
+.contact-split-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+.contact-title {
+  font-size: 32px;
+  margin-bottom: 28px;
+  color: var(--text-dark);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 480px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-green);
+  background-color: #ffffff;
+  font-size: 13.5px;
+  color: var(--text-dark);
+  outline: none;
+  transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 3px rgba(56, 161, 105, 0.15);
+}
+
+.form-submit-row {
+  margin-top: 8px;
+}
+
+.btn-submit {
+  border-radius: var(--radius-sm);
+  padding: 12px 32px;
+  font-weight: 600;
+}
+
+.contact-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.map-card-preview {
+  width: 100%;
+  height: 320px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
+
+.map-card-preview iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  filter: contrast(1.05) saturate(1.1);
+}
+
+/* --------------------------------------------------------------------------
+   11. Footer Section
+   -------------------------------------------------------------------------- */
+.footer-dark {
+  background-color: var(--bg-dark-footer);
+  color: rgba(255, 255, 255, 0.85);
+  padding-top: 64px;
+  padding-bottom: 24px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1.2fr 1fr;
+  gap: 40px;
+  margin-bottom: 48px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.footer-logo .logo-badge {
+  background-color: var(--highlight-green);
+}
+
+.footer-logo h2 {
+  font-size: 18px;
+  color: var(--text-white);
+}
+
+.footer-brand-desc {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.65;
+  max-width: 320px;
+}
+
+.footer-col h4 {
+  font-size: 15px;
+  color: var(--text-white);
+  margin-bottom: 20px;
+}
+
+.footer-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-col ul li {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.75);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-col ul li a:hover {
+  color: var(--accent-lime);
+}
+
+.footer-map-box {
+  width: 100%;
+  height: 120px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.footer-map-box iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  filter: invert(90%) hue-rotate(180deg) brightness(85%) contrast(90%);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.social-icons {
+  display: flex;
+  gap: 16px;
+}
+
+.social-icons a {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 18px;
+}
+
+.social-icons a:hover {
+  color: var(--accent-lime);
+}
+
+/* --------------------------------------------------------------------------
+   12. Toast Notification
+   -------------------------------------------------------------------------- */
+.toast-notification {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: var(--bg-dark-footer);
+  color: white;
+  padding: 16px 22px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  z-index: 2000;
+  transform: translateY(100px);
+  opacity: 0;
+  transition: var(--transition);
+  border: 1px solid rgba(72, 187, 120, 0.3);
+}
+
+.toast-notification.show {
+  transform: translateY(0);
+  opacity: 1;
+}

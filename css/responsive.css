@@ -1,0 +1,384 @@
+/* ==========================================================================
+   SMKN 1 BOYOLANGU - FULLY RESPONSIVE MEDIA QUERIES BREAKPOINTS
+   Covers Ultra-Wide (1400px+), Laptops (1180px), Tablets (992px),
+   Mobile (768px), Small Phones (480px), and Extra Small Phones (360px).
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Ultra-Wide & Large Desktop Screens (1400px and up)
+   -------------------------------------------------------------------------- */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1240px;
+  }
+
+  .hero-title {
+    font-size: 50px;
+  }
+
+  .section-title {
+    font-size: 42px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. Small Laptops & Desktop Scaling (max-width: 1180px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1180px) {
+  .container {
+    padding: 0 28px;
+  }
+
+  .hero-title {
+    font-size: 40px;
+  }
+
+  .section-title {
+    font-size: 34px;
+  }
+
+  .galeri-split-layout {
+    gap: 28px;
+  }
+
+  .contact-split-layout {
+    gap: 36px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. Tablet Portrait & iPad Pro (max-width: 992px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 992px) {
+  .hero-section {
+    min-height: 75vh;
+    padding-top: 100px;
+  }
+
+  .about-cards-grid,
+  .advantages-grid,
+  .fasilitas-staggered-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Make the 3rd card span full width gracefully on 2-col grids */
+  .about-cards-grid .about-card:nth-child(3),
+  .advantages-grid .advantage-card:nth-child(3),
+  .fasilitas-staggered-grid .fasilitas-card:nth-child(3) {
+    grid-column: span 2;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+  }
+
+  .jurusan-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .galeri-split-layout {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .galeri-text-content {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .contact-split-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-form {
+    max-width: 100%;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. Mobile Devices & Tablets Landscape (max-width: 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  /* Navigation Bar - Drawer Dropdown */
+  .nav-menu {
+    position: fixed;
+    top: 72px;
+    left: 16px;
+    right: 16px;
+    width: auto;
+    background-color: #ffffff;
+    flex-direction: column;
+    padding: 24px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--border-color);
+    display: none;
+    z-index: 1001;
+    gap: 18px;
+  }
+
+  .nav-menu.open {
+    display: flex;
+    animation: menuSlideDown 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  @keyframes menuSlideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .mobile-toggle {
+    display: block;
+  }
+
+  /* Hero Section */
+  .hero-section {
+    min-height: 68vh;
+    padding-top: 100px;
+    padding-bottom: 50px;
+    text-align: center;
+  }
+
+  .hero-content {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-title {
+    font-size: 32px;
+    line-height: 1.25;
+    margin-bottom: 16px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+    margin-bottom: 28px;
+  }
+
+  .hero-cta {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  /* Sections Spacing & Typography */
+  .section {
+    padding: 64px 0;
+  }
+
+  .section-header {
+    margin-bottom: 40px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .section-subtitle,
+  .about-desc {
+    font-size: 14px;
+  }
+
+  /* Cards Grids -> Stack to 1 Column */
+  .about-cards-grid,
+  .advantages-grid,
+  .jurusan-grid,
+  .fasilitas-staggered-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .about-cards-grid .about-card:nth-child(3),
+  .advantages-grid .advantage-card:nth-child(3),
+  .fasilitas-staggered-grid .fasilitas-card:nth-child(3) {
+    grid-column: span 1;
+    max-width: 100%;
+  }
+
+  .fasilitas-card.card-staggered {
+    margin-top: 0;
+  }
+
+  /* Gallery Composition - Scaled Down for 768px */
+  .galeri-composition-wrapper {
+    height: 380px;
+    max-width: 380px;
+  }
+
+  .card-main-tilted {
+    width: 240px;
+    height: 255px;
+    top: 10px;
+    left: 15px;
+  }
+
+  .card-sub-tilted {
+    width: 250px;
+    height: 165px;
+    top: 145px;
+    right: 10px;
+  }
+
+  .card-mini-tilted {
+    width: 195px;
+    height: 140px;
+    bottom: 12px;
+    left: 25px;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. Small Smartphone Screens (max-width: 480px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .header {
+    padding: 14px 0;
+  }
+
+  .logo-text h1 {
+    font-size: 14.5px;
+  }
+
+  .hero-subtitle {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .hero-cta {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  /* Gallery Composition - Scaled for Narrow Phone Screens */
+  .galeri-composition-wrapper {
+    height: 320px;
+    max-width: 300px;
+  }
+
+  .card-main-tilted {
+    width: 190px;
+    height: 200px;
+    top: 10px;
+    left: 10px;
+  }
+
+  .card-sub-tilted {
+    width: 200px;
+    height: 130px;
+    top: 115px;
+    right: 5px;
+  }
+
+  .card-mini-tilted {
+    width: 155px;
+    height: 115px;
+    bottom: 10px;
+    left: 15px;
+  }
+
+  /* Prevent auto-zoom on iOS Safari when focusing input/textarea */
+  .form-group input,
+  .form-group textarea {
+    font-size: 16px !important;
+  }
+
+  .map-card-preview {
+    height: 240px;
+  }
+
+  .toast-notification {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    width: auto;
+    max-width: none;
+    justify-content: flex-start;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. Extra Small Phones (max-width: 360px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 360px) {
+  .hero-title {
+    font-size: 25px;
+  }
+
+  .section-title {
+    font-size: 22px;
+  }
+
+  .galeri-composition-wrapper {
+    height: 280px;
+    max-width: 260px;
+  }
+
+  .card-main-tilted {
+    width: 165px;
+    height: 175px;
+    top: 8px;
+    left: 8px;
+  }
+
+  .card-sub-tilted {
+    width: 175px;
+    height: 115px;
+    top: 100px;
+    right: 4px;
+  }
+
+  .card-mini-tilted {
+    width: 135px;
+    height: 100px;
+    bottom: 8px;
+    left: 10px;
+  }
+}

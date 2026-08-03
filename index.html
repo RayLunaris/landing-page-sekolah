@@ -3,480 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Website Resmi SMKN 1 Boyolangu Tulungagung. Sekolah Kejuruan Unggul mencetak SDM berkualitas, siap kerja, berkarakter, dan berdaya saing global.">
-  <meta name="keywords" content="SMKN 1 Boyolangu, SMK Tulungagung, RPL, AKL, TKJ, Animasi, Sekolah Kejuruan">
-  <meta name="author" content="SMKN 1 Boyolangu">
-  <title>SMKN 1 Boyolangu — Official Landing Page</title>
+  <title>SMKN 1 Boyolangu - Generasi Unggul Siap Kerja</title>
+  <meta name="description" content="SMK Negeri 1 Boyolangu menciptakan lulusan berkarakter, unggul, dan siap menghadapi dunia industri melalui penguatan Tefa serta program kerja sama internasional.">
 
-  <!-- Google Fonts: Poppins & Inter -->
+  <!-- Google Fonts & Remix Icon -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Remix Icon CDN -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
 
-  <!-- Stylesheet -->
+  <!-- Modular Master Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <!-- ==========================================================================
+       MODULAR SECTION ROOTS
+       Every section component is loaded modularly from js/sections/
+       ========================================================================== -->
+  <div id="section-header"></div>
+  <main>
+    <div id="section-hero"></div>
+    <div id="section-about"></div>
+    <div id="section-keunggulan"></div>
+    <div id="section-jurusan"></div>
+    <div id="section-fasilitas"></div>
+    <div id="section-galeri"></div>
+    <div id="section-contact"></div>
+  </main>
+  <div id="section-footer"></div>
 
-  <!-- ==========================================
-       NAVIGATION BAR (STICKY HEADER)
-       ========================================== -->
-  <header class="header" id="header">
-    <div class="container nav-container">
-      <a href="#home" class="logo-brand" id="logoBrand">
-        <div class="logo-badge">
-          <i class="ri-government-line"></i>
-        </div>
-        <div class="logo-text">
-          <h1>SMKN 1 BOYOLANGU</h1>
-        </div>
-      </a>
-
-      <nav>
-        <ul class="nav-menu" id="navMenu">
-          <li><a href="#home" class="nav-link active" id="navHome">Home</a></li>
-          <li><a href="#tentang" class="nav-link" id="navTentang">Tentang Kami</a></li>
-          <li><a href="#jurusan" class="nav-link" id="navJurusan">Program Keahlian</a></li>
-          <li><a href="#galeri" class="nav-link" id="navGaleri">Galeri</a></li>
-          <li><a href="#kontak" class="nav-link" id="navKontak">Contact</a></li>
-        </ul>
-      </nav>
-
-      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
-        <i class="ri-menu-line"></i>
-      </button>
-    </div>
-  </header>
-
-  <!-- ==========================================
-       HERO SECTION
-       ========================================== -->
-  <section class="hero-section" id="home">
-    <div class="hero-bg"></div>
-    <div class="hero-overlay"></div>
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-subtitle">
-          WELCOME TO
-        </div>
-        <h1 class="hero-title">
-          SMK NEGERI 1 <br><span class="highlight-green">BOYOLANGU</span>
-        </h1>
-        <p class="hero-description">
-          Kami menciptakan lingkungan belajar yang interaktif dan inspiratif, sehingga setiap siswa dapat belajar dengan nyaman, aktif, dan percaya diri.
-        </p>
-
-        <div class="hero-cta">
-          <a href="#tentang" class="btn btn-primary-green" id="btnJelajahi">
-            Jelajahi Sekolah
-          </a>
-          <a href="#kontak" class="btn btn-white-outline" id="btnHubungi">
-            Hubungi Kami
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       SECTION: TENTANG KAMI
-       ========================================== -->
-  <section class="section section-about" id="tentang">
-    <div class="container">
-      <div class="about-header-wrapper">
-        <div class="about-header-content">
-          <span class="section-tag-green">TENTANG KAMI</span>
-          <h2 class="section-title">
-            Sekolah dengan Komitmen <br>Mencetak <span class="highlight-green">Generasi Unggul</span>
-          </h2>
-          <p class="about-desc">
-            SMK Negeri 1 Boyolangu mencetak lulusan yang unggul, berkarakter, dan siap kerja melalui pembelajaran berbasis proyek serta kerja sama dengan dunia industri.
-          </p>
-          <a href="#jurusan" class="btn btn-pill-outline" id="btnAboutMore">
-            Lihat Selengkapnya
-          </a>
-        </div>
-      </div>
-
-      <div class="about-cards-grid">
-        <!-- Visi -->
-        <div class="about-card">
-          <div class="card-icon-circle">
-            <img src="assets/icons/flag.png" alt="Visi Icon" class="icon-img">
-          </div>
-          <h3>Visi</h3>
-          <p>Unggul, berkarakter, siap kerja, wirausaha, dan studi lanjut.</p>
-        </div>
-
-        <!-- Misi -->
-        <div class="about-card">
-          <div class="card-icon-circle">
-            <img src="assets/icons/graduation.png" alt="Misi Icon" class="icon-img">
-          </div>
-          <h3>Misi</h3>
-          <p>Membangun hardskill, softskill, dan karakter siswa melalui pembelajaran berbasis proyek dan Teaching Factory.</p>
-        </div>
-
-        <!-- Sejarah -->
-        <div class="about-card">
-          <div class="card-icon-circle">
-            <img src="assets/icons/history.png" alt="Sejarah Icon" class="icon-img">
-          </div>
-          <h3>Sejarah</h3>
-          <p>SMK Negeri 1 Boyolangu berawal dari SMEA Mardi Putero yang didirikan oleh Yayasan Mardi Putero pada tahun 1960/1961.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       SECTION: KEUNGGULAN KAMI ("Why Choose Our School")
-       ========================================== -->
-  <section class="section section-advantages" id="keunggulan">
-    <!-- Decorative background curves -->
-    <div class="bg-wavy-accent wavy-right"></div>
-    <div class="container">
-      <div class="section-header center">
-        <span class="section-tag-green">KEUNGGULAN KAMI</span>
-        <h2 class="section-title">Why Choose Our School</h2>
-      </div>
-
-      <div class="advantages-grid">
-        <!-- Card 1 -->
-        <div class="advantage-card">
-          <div class="advantage-icon-circle">
-            <img src="assets/icons/chart-line.png" alt="Penguatan Tefa Icon" class="icon-img">
-          </div>
-          <h3>Penguatan Tefa</h3>
-          <p>KB-pusat pengembangan bahasa asing untuk mendukung kesiapan siswa menghadapi dunia kerja global.</p>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="advantage-card">
-          <div class="advantage-icon-circle">
-            <img src="assets/icons/eyes-on.png" alt="Bekerja di Jepang Icon" class="icon-img">
-          </div>
-          <h3>Bekerja di Jepang</h3>
-          <p>Siap studi lanjut dan bekerja di Jepang melalui program kerja sama dan pembekalan bahasa serta budaya kerja.</p>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="advantage-card">
-          <div class="advantage-icon-circle">
-            <img src="assets/icons/shrine.png" alt="Kampus D3 PENS Icon" class="icon-img">
-          </div>
-          <h3>Kampus D3 PENS</h3>
-          <p>SMK Negeri 1 Boyolangu menjadi kelas D3 PENS, membuka jalur studi lanjut langsung bagi lulusan.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       SECTION: PROGRAM KEAHLIAN
-       ========================================== -->
-  <section class="section section-jurusan" id="jurusan">
-    <div class="container">
-      <div class="section-header center">
-        <span class="section-tag-green">PROGRAM KEAHLIAN</span>
-        <h2 class="section-title">Program Keahlian Kami</h2>
-        <p class="section-subtitle">
-          Temukan jurusan yang sesuai dengan minat dan bakatmu untuk mempersiapkan masa depan.
-        </p>
-      </div>
-
-      <div class="jurusan-grid">
-        <!-- RPL -->
-        <div class="jurusan-card">
-          <div class="jurusan-img-box">
-            <img src="assets/images/rpl.jpg" alt="Rekayasa Perangkat Lunak">
-            <span class="jurusan-badge-dark">RPL</span>
-          </div>
-          <div class="jurusan-content">
-            <h3>Rekayasa Perangkat Lunak</h3>
-            <p>Membekali siswa dengan keterampilan pemrograman dan pengembangan aplikasi web serta mobile.</p>
-          </div>
-        </div>
-
-        <!-- AKL -->
-        <div class="jurusan-card">
-          <div class="jurusan-img-box">
-            <img src="assets/images/akl.jpg" alt="Akuntansi">
-            <span class="jurusan-badge-dark">AKL</span>
-          </div>
-          <div class="jurusan-content">
-            <h3>Akuntansi</h3>
-            <p>Melatih siswa dalam pengelolaan keuangan dan penyusunan laporan sesuai standar dunia kerja.</p>
-          </div>
-        </div>
-
-        <!-- TKJ -->
-        <div class="jurusan-card">
-          <div class="jurusan-img-box">
-            <img src="assets/images/tkj.jpg" alt="Teknik Komputer dan Jaringan">
-            <span class="jurusan-badge-dark">TKJ</span>
-          </div>
-          <div class="jurusan-content">
-            <h3>Teknik Komputer dan Jaringan</h3>
-            <p>Mendidik siswa menguasai instalasi jaringan dan administrasi sistem komputer.</p>
-          </div>
-        </div>
-
-        <!-- AN -->
-        <div class="jurusan-card">
-          <div class="jurusan-img-box">
-            <img src="assets/images/animasi.jpg" alt="Animasi">
-            <span class="jurusan-badge-dark">AN</span>
-          </div>
-          <div class="jurusan-content">
-            <h3>Animasi</h3>
-            <p>Mengasah kreativitas siswa dalam produksi animasi 2D dan 3D serta desain karakter.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="jurusan-cta-center">
-        <a href="#kontak" class="btn btn-pill-outline">Lihat Selengkapnya</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       SECTION: FASILITAS PENDUKUNG
-       ========================================== -->
-  <section class="section section-fasilitas" id="fasilitas">
-    <div class="bg-wavy-accent wavy-left"></div>
-    <div class="container">
-      <div class="section-header center">
-        <span class="section-tag-green">FASILITAS SEKOLAH</span>
-        <h2 class="section-title">FASILITAS PENDUKUNG</h2>
-        <p class="section-subtitle">
-          Fasilitas yang mendukung proses belajar dan pengembangan potensi siswa.
-        </p>
-      </div>
-
-      <div class="fasilitas-staggered-grid">
-        <!-- Card 1: Laboratorium -->
-        <div class="fasilitas-card">
-          <div class="fasilitas-img-box">
-            <div class="fasilitas-img-wrap">
-              <img src="assets/images/lab.jpg" alt="Laboratorium SMKN 1 Boyolangu">
-            </div>
-            <div class="floating-circle-icon">
-              <i class="ri-macbook-line"></i>
-            </div>
-          </div>
-          <div class="fasilitas-body">
-            <h3>Laboratorium</h3>
-            <p>Dilengkapi komputer dan software modern untuk praktik dan pembelajaran digital.</p>
-            <a href="#kontak" class="link-more">Selengkapnya →</a>
-          </div>
-        </div>
-
-        <!-- Card 2: Perpustakaan (Staggered down) -->
-        <div class="fasilitas-card card-staggered">
-          <div class="fasilitas-img-box">
-            <div class="fasilitas-img-wrap">
-              <img src="assets/images/perpustakaan.jpg" alt="Perpustakaan SMKN 1 Boyolangu">
-            </div>
-            <div class="floating-circle-icon">
-              <i class="ri-book-3-line"></i>
-            </div>
-          </div>
-          <div class="fasilitas-body">
-            <h3>Perpustakaan</h3>
-            <p>Ruang belajar nyaman dengan koleksi buku dan sumber belajar digital yang lengkap.</p>
-            <a href="#kontak" class="link-more">Selengkapnya →</a>
-          </div>
-        </div>
-
-        <!-- Card 3: Ruang Kelas -->
-        <div class="fasilitas-card">
-          <div class="fasilitas-img-box">
-            <div class="fasilitas-img-wrap">
-              <img src="assets/images/kelas.jpg" alt="Ruang Kelas SMKN 1 Boyolangu">
-            </div>
-            <div class="floating-circle-icon">
-              <i class="ri-building-4-line"></i>
-            </div>
-          </div>
-          <div class="fasilitas-body">
-            <h3>Ruang Kelas</h3>
-            <p>Ruang kelas luas dan nyaman untuk suasana belajar yang produktif.</p>
-            <a href="#kontak" class="link-more">Selengkapnya →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       SECTION: GALERI SEKOLAH
-       ========================================== -->
-  <section class="section section-galeri" id="galeri">
-    <div class="bg-wavy-accent wavy-right-bottom"></div>
-    <div class="container">
-      <div class="galeri-split-layout">
-        <!-- Left Side: Tilted Stacked Photo Composition -->
-        <div class="galeri-composition-wrapper">
-          <div class="photo-card card-main-tilted">
-            <img src="assets/images/galeri-piala.png" alt="Piala Prestasi SMKN 1 Boyolangu">
-          </div>
-          <div class="photo-card card-sub-tilted">
-            <img src="assets/images/galeri-trophies.jpg" alt="Piala dan Penghargaan SMKN 1 Boyolangu">
-          </div>
-          <div class="photo-card card-mini-tilted">
-            <img src="assets/images/galeri-confetti.jpg" alt="Perayaan Siswa SMKN 1 Boyolangu">
-          </div>
-        </div>
-
-        <!-- Right Side: Content Text -->
-        <div class="galeri-text-content">
-          <span class="section-tag-green">GALERI SEKOLAH</span>
-          <h2 class="section-title">
-            Momen Berharga di <br><span class="highlight-green">SMKN 1 Boyolangu</span>
-          </h2>
-          <p class="galeri-desc">
-            Lihatlah keseharian kami, dari aktivitas belajar di kelas, praktikum di laboratorium, hingga prestasi yang kami raih di tingkat nasional.
-          </p>
-          <a href="#galeri" class="btn btn-pill-outline" id="btnLihatGaleri">
-            Lihat Seluruh Galeri
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       SECTION: CONTACT US
-       ========================================== -->
-  <section class="section section-contact" id="kontak">
-    <div class="container">
-      <div class="contact-split-layout">
-        <!-- Left Column: Form -->
-        <div class="contact-left-col">
-          <h2 class="contact-title">Contact <span class="highlight-green">Us</span></h2>
-
-          <form id="contactForm" class="contact-form">
-            <div class="form-group">
-              <label for="inputName">Name</label>
-              <input type="text" id="inputName" placeholder="Enter your name" required>
-            </div>
-
-            <div class="form-group">
-              <label for="inputNumber">Number</label>
-              <input type="tel" id="inputNumber" placeholder="Enter your number" required>
-            </div>
-
-            <div class="form-group">
-              <label for="inputEmail">Email</label>
-              <input type="email" id="inputEmail" placeholder="Enter your email" required>
-            </div>
-
-            <div class="form-group">
-              <label for="inputMessage">Message</label>
-              <textarea id="inputMessage" rows="4" placeholder="Your message" required></textarea>
-            </div>
-
-            <div class="form-submit-row">
-              <button type="submit" class="btn btn-primary-green btn-submit" id="btnSubmitContact">
-                Send message
-              </button>
-            </div>
-          </form>
-        </div>
-
-        <!-- Right Column: Subtitle + Map Preview Card -->
-        <div class="contact-right-col">
-          <p class="contact-subtitle">
-            Hubungi kami untuk informasi seputar pendaftaran, program, atau layanan sekolah.
-          </p>
-
-          <div class="map-card-preview">
-            <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3950.419266395982!2d111.905646!3d-8.089025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e78e2e2ca1d2d31%3A0xb355152efd33ff4b!2sSMK%20Negeri%201%20Boyolangu!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
-              allowfullscreen="" 
-              loading="lazy" 
-              referrerpolicy="no-referrer-when-downgrade"
-              title="Lokasi Google Maps SMKN 1 Boyolangu">
-            </iframe>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================
-       FOOTER SECTION
-       ========================================== -->
-  <footer class="footer-dark">
-    <div class="container">
-      <div class="footer-grid">
-        <!-- Col 1: Brand & Vision -->
-        <div class="footer-col brand-col">
-          <div class="footer-logo">
-            <div class="logo-badge">
-              <i class="ri-government-line"></i>
-            </div>
-            <h2>SMKN 1 Boyolangu</h2>
-          </div>
-          <p class="footer-brand-desc">
-            Mewujudkan generasi unggul, berkarakter, dan siap menghadapi tantangan masa depan melalui pendidikan berkualitas.
-          </p>
-        </div>
-
-        <!-- Col 2: Quick Links -->
-        <div class="footer-col links-col">
-          <h4>Quick Links</h4>
-          <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#tentang">About</a></li>
-            <li><a href="#kontak">Contact Us</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: Contact Us -->
-        <div class="footer-col contact-col">
-          <h4>Contact Us</h4>
-          <ul>
-            <li><i class="ri-map-pin-line"></i> Jl. Mangunsarkoro No. 01, Boyolangu, Tulungagung</li>
-            <li><i class="ri-phone-line"></i> (0355) 123456</li>
-            <li><i class="ri-mail-line"></i> info@smkn1boyolangu.sch.id</li>
-          </ul>
-        </div>
-
-        <!-- Col 4: Location Map Preview -->
-        <div class="footer-col map-col">
-          <h4>Location</h4>
-          <div class="footer-map-box">
-            <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3950.419266395982!2d111.905646!3d-8.089025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e78e2e2ca1d2d31%3A0xb355152efd33ff4b!2sSMK%20Negeri%201%20Boyolangu!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
-              allowfullscreen="" 
-              loading="lazy" 
-              title="Mini Map SMKN 1 Boyolangu">
-            </iframe>
-          </div>
-        </div>
-      </div>
-
-      <!-- Footer Bottom Bar -->
-      <div class="footer-bottom">
-        <p>&copy; 2026 SMKN 1 Boyolangu. All Rights Reserved.</p>
-        <div class="social-icons">
-          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
-          <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="ri-tiktok-line"></i></a>
-          <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="ri-youtube-line"></i></a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ==========================================
-       TOAST NOTIFICATION FOR FORM SUBMIT
-       ========================================== -->
+  <!-- Toast Notification for Form Submissions -->
   <div class="toast-notification" id="toastNotification">
     <i class="ri-checkbox-circle-fill" style="font-size: 24px; color: #48bb78;"></i>
     <div>
@@ -485,7 +41,21 @@
     </div>
   </div>
 
-  <!-- Script -->
+  <!-- 1. Modular HTML Section Components -->
+  <script src="js/sections/header.js"></script>
+  <script src="js/sections/hero.js"></script>
+  <script src="js/sections/about.js"></script>
+  <script src="js/sections/keunggulan.js"></script>
+  <script src="js/sections/jurusan.js"></script>
+  <script src="js/sections/fasilitas.js"></script>
+  <script src="js/sections/galeri.js"></script>
+  <script src="js/sections/contact.js"></script>
+  <script src="js/sections/footer.js"></script>
+
+  <!-- 2. Modular Interactive & Navigation Logic -->
+  <script src="js/nav.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/contact.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
